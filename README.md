@@ -1,5 +1,7 @@
 # BrowserSolver MCP Server
 
+[![browsersolver/browsersolver-mcp MCP server](https://glama.ai/mcp/servers/browsersolver/browsersolver-mcp/badges/score.svg)](https://glama.ai/mcp/servers/browsersolver/browsersolver-mcp)
+
 Official [Model Context Protocol](https://modelcontextprotocol.io) server for the [BrowserSolver](https://www.browsersolver.com) web unlocker API.
 
 Unlock, render, crawl and screenshot any website — anti-bot bypass and technology detection through one API.
